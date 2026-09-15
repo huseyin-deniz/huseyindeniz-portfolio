@@ -1,0 +1,3 @@
+Earth surface texture: Three.js examples planetary texture.
+Source: https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg
+Used as geographical context, not a live satellite data product.

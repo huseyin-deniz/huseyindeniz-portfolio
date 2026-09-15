@@ -1,0 +1,34 @@
+[
+  {
+    "path": "public/favicon.svg",
+    "sha256": "2372c1fc835d28fc67f9e09215538a0c4112a6a43ca5ec1788c486052ba86f87"
+  },
+  {
+    "path": "public/images/digital-twin-lab.png",
+    "sha256": "9e971f03630a8cc5cb7284579ba2ff3c3e1a2175191cd391f65def4b108b8775"
+  },
+  {
+    "path": "public/images/software-studio.png",
+    "sha256": "97b5052aef72ad2967b99bcff8f5570b09f5ec6610182370e6b0100e942c8ac5"
+  },
+  {
+    "path": "public/images/earth-observation.png",
+    "sha256": "ad7bff5fa0eaa005d0dea1861a163fbfd361a17de4eaf0529f1dbc02b2efb592"
+  },
+  {
+    "path": "public/images/earth-surface.jpg",
+    "sha256": "2faa400d1eade3bc44caf6750d1b772bd9bbb6d87362c02bc7c3304e78fa0a9d"
+  },
+  {
+    "path": "public/images/earth-surface-source.txt",
+    "sha256": "a09ff309d7d53338f76fc268320461686daa549a7527b07a30adcd0425d7ded0"
+  },
+  {
+    "path": "public/images/huseyin-deniz.jpg",
+    "sha256": "a97c3371d661684294f5c3b2cea4d903dcfa09a0b50a37fd9878866f05fccce4"
+  },
+  {
+    "path": "public/documents/Huseyin-Deniz-CV.pdf",
+    "sha256": "520151f28504cb542206a59052d2a55b2946548874ee6b7b3a9408a82b3d42f0"
+  }
+]

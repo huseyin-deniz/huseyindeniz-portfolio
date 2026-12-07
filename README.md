@@ -43,7 +43,7 @@ Personal developer & researcher portfolio showcasing full-stack web engineering,
 Requires **Node.js `>= 22.13`** (see `.nvmrc`).
 
 ```bash
-git clone https://github.com/cicero06/huseyindeniz-portfolio.git
+git clone https://github.com/huseyin-deniz/huseyindeniz-portfolio.git
 cd huseyindeniz-portfolio
 
 npm install
@@ -65,4 +65,4 @@ npm run format      # Format with Prettier
 
 ## Author
 
-- **Hüseyin Deniz** — [huseyindeniz.me](https://huseyindeniz.me/) · [GitHub (@cicero06)](https://github.com/cicero06) · `huseyinn.dnz@gmail.com`
+- **Hüseyin Deniz** — [huseyindeniz.me](https://huseyindeniz.me/) · [GitHub (@huseyin-deniz)](https://github.com/huseyin-deniz) · `huseyinn.dnz@gmail.com`
